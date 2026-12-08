@@ -2,6 +2,8 @@
 
 A five-page hotel website design with destinations, hotels, experiences and offers. It runs as a static site with the bundled Bootstrap stylesheet and JavaScript.
 
+[Open the live demo on Vercel](https://adityagit-taj-hotel-demo.vercel.app)
+
 ## Preview locally
 
 From the repository root, run `python -m http.server 8000` and open [the home page](http://localhost:8000/).
